@@ -1,0 +1,32 @@
+body {
+background-color: bisque;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+text-align: center;
+
+}
+
+h1 {
+color: brown;
+font-size: medium;
+text-decoration: line-through;
+
+}
+
+h2 {
+text-transform: uppercase;
+letter-spacing: 3px;
+
+}
+
+p {
+color: black;
+font-size: 30px;
+line-height: 1.5;
+width: 70%;
+padding: 15 px;
+margin: 40px auto;
+border: 3px solid snow;
+border-radius: 20px;
+box-shadow: 0 2px 5px gray;
+
+}
